@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>En ce moment sur nos réseaux</title>
+<link rel="stylesheet" href="app/ecran.css">
+</head>
+<body>
+<!-- Écran télé : affiche en boucle les posts publiés (avec lien) des derniers jours.
+     LECTURE SEULE : cette page ne modifie jamais les données.
+     Options d'adresse : ?duree=20 (secondes par post) · ?jours=60 (période) · ?demo -->
+<header>
+  <div class="titre"><span class="trait"></span>En ce moment sur nos réseaux</div>
+  <div class="horloge" id="horloge"></div>
+</header>
+<main id="scene"><p class="message">Chargement…</p></main>
+<footer>
+  <div class="points" id="points"></div>
+  <div class="etat" id="etat"></div>
+  <button id="plein-ecran" class="discret">Plein écran (F)</button>
+</footer>
+<div class="progression"><div id="barre"></div></div>
+<script src="app/logique.js"></script>
+<script src="app/demo.js"></script>
+<script src="app/ecran.js"></script>
+</body>
+</html>

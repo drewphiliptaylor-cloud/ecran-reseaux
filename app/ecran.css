@@ -1,0 +1,41 @@
+/* Écran télé — sombre, lisible de loin, aux couleurs Spektr. */
+:root{--cyan:#4ED6EE;--violet:#9B5CF6;--magenta:#E83FE0;--nuit:#0B0F12;--spektr:linear-gradient(90deg,var(--cyan),var(--violet) 55%,var(--magenta))}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--nuit);color:#F2F4F7;font-family:"Avenir Next","Futura","Helvetica Neue",Arial,sans-serif;overflow:hidden}
+body{display:grid;grid-template-rows:auto 1fr auto auto}
+body.repos{cursor:none}
+body.repos .discret{opacity:0}
+header{display:flex;justify-content:space-between;align-items:center;padding:2.2vh 3vw}
+.titre{font-size:1.6vw;letter-spacing:.35em;text-transform:uppercase;font-weight:600;display:flex;align-items:center;gap:1vw}
+.trait{display:inline-block;width:3vw;height:.5vh;background:var(--spektr);border-radius:4px}
+.horloge{font-size:1.4vw;color:#9AA3AF}
+main{padding:0 3vw;min-height:0}
+.post{display:grid;grid-template-columns:1.25fr 1fr;gap:3vw;height:100%;align-items:center;animation:apparition .8s ease}
+@keyframes apparition{from{opacity:0;transform:translateY(1.5vh)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.post{animation:none}}
+.media{height:72vh;border-radius:1.2vw;overflow:hidden;background:#151A20;display:flex;align-items:center;justify-content:center;position:relative}
+.media img{width:100%;height:100%;object-fit:cover}
+.media.youtube .lecture{position:absolute;font-size:6vw;color:#fff;background:rgba(196,22,28,.9);border-radius:1.2vw;padding:0 2.5vw;line-height:1.4}
+.media.cadre{background:#fff}
+.media.cadre iframe{width:100%;height:100%;border:0}
+.carte-lien{flex-direction:column;gap:2vh;background:radial-gradient(circle at 30% 20%,rgba(78,214,238,.25),transparent 60%),radial-gradient(circle at 80% 80%,rgba(232,63,224,.25),transparent 60%),#151A20}
+.grand-canal{font-size:4.5vw;font-weight:800}
+.domaine{font-size:1.6vw;color:#9AA3AF}
+.infos{display:grid;gap:2.5vh;align-content:center}
+.badge{justify-self:start;font-size:1.3vw;font-weight:700;text-transform:uppercase;letter-spacing:.12em;padding:.6vh 1vw;border-radius:.6vw;background:#4A5563}
+.badge.instagram{background:#B02A78}.badge.linkedin{background:#0A66C2}.badge.youtube{background:#C4161C}.badge.site{background:#4A5563}
+.infos h1{margin:0;font-size:3.6vw;line-height:1.1}
+.projet{margin:0;font-size:1.9vw;color:#C9CED6}
+.quand{margin:0;font-size:1.4vw;color:#9AA3AF}
+footer{display:flex;align-items:center;gap:2vw;padding:2vh 3vw}
+.points{display:flex;gap:.6vw}
+.points span{width:.8vw;height:.8vw;border-radius:50%;background:#3A4250}
+.points span.actif{background:var(--spektr)}
+.etat{margin-left:auto;font-size:1vw;color:#6B7380}
+.discret{background:none;border:1px solid #3A4250;color:#9AA3AF;border-radius:.6vw;padding:.6vh 1vw;font:inherit;font-size:1vw;cursor:pointer;transition:opacity .4s}
+.progression{height:.6vh;background:#1C222A}
+#barre{height:100%;width:0;background:var(--spektr)}
+.message{display:grid;place-content:center;text-align:center;height:100%;font-size:2vw;gap:2vh}
+.message p{margin:0}
+.message .petit{font-size:1.3vw;color:#9AA3AF}
+.gros-bouton{justify-self:center;font:inherit;font-size:1.6vw;font-weight:700;padding:1.6vh 2.4vw;border:0;border-radius:.8vw;background:var(--spektr);color:var(--nuit);cursor:pointer}
